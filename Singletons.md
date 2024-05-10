@@ -19,7 +19,7 @@ This gets signaled upon the player respawning.
 ### checkpoint_touched
 This gets signaled when the player touches a checkpoint.
 ### update_checkpoint
-(Victor, please help me out on what this one does -PoeDev)
+Helps the game understand that a checkpoint has been touched.
 ### finish
 This gets signaled when the player finishes the level.
 ## Collectables
