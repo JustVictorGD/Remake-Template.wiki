@@ -36,7 +36,7 @@ This gets signaled when the player loses money after they collected all the coin
 ### key_collected(key_id, true_id)
 This gets signaled when the player collects a key.
 * key_id - The ID of the key collected.
-* true_id - (Victor, I don't know what this does. - PoeDev)
+* true_id - The unique key ID of the key generated when the area is loaded. Used for connecting to specific elements in the keys array.
 ### key_lost(key_id)
 This gets signaled when the player loses a key via dying.
 * key_id - The ID of the key lost.
@@ -45,9 +45,9 @@ This gets signaled when the player loses a key via dying.
 This gets signaled when an area is loaded.
 * area - The area that is loaded.
 ### send_current_scene(scene)
-(Victor, please document this. - PoeDev)
+Sends the current owner scene object to be stored and accessed in AreaManager.
 ### open_doors_in_cutscenes
-Opens the doors in the cutscene queue? (Victor, could you document this correctly please? - PoeDev)
+Triggers the door's opening inside of a cutscene.
 ## Object Related Signals
 ### paint_collected
 This gets signaled upon a paint being collected.
