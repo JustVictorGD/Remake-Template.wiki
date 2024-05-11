@@ -44,6 +44,30 @@ TO BE DOCUMENTED
 This will contain the game's save data.
 ### coordinates_data (Dictionary)
 TO BE DOCUMENTED
+### door_info (Dictionary)
+TO BE DOCUMENTED
+### money_thresholds (Array)
+Something related to gold doors. (Will be documented better)
+### deaths (Int)
+The amount of times the player has died.
+### current_scene (Node2D?)
+The current scene's object.
+### time (Float)
+The amount of time passed in the level.
+### total_seconds (Int)
+The total amount of seconds that has passed in the level.
+### hours (Int)
+Amount of hours that have passed.
+### minutes (Int)
+Amount of minutes that have passed.
+### seconds (Int)
+Amount of seconds that have passed.
+### milliseconds (Int)
+Amount of milliseconds that have passed.
+### time_string (String)
+The time shown on the timer on the bottom right.
+### millisecond_string (String)
+The string separate from time_string that specifically shows the milliseconds.
 # GameState
 ## Variables
 ### finish_touched (Bool)
