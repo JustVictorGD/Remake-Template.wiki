@@ -1,5 +1,31 @@
 # AreaManager
-TO BE DOCUMENTED
+## Constants
+### AREA_SIZE (Vector2)
+The size of the area in tiles.
+## Variables
+### player_position (Vector2)
+This is the position of the player.
+### current_position (Vector2i)
+The current area position(?)
+### respawn (Dictionary)
+The player's respawn position when they die.
+* "position" (Vector2) - The position the player spawns at.
+* "area_file_path" (String) - The file path of the area the player respawns at.
+### current_checkpoint (Dictionary)
+The current checkpoint the player will respawn at.
+* "id" (Int) - The id of the checkpoint in the area.
+* "area_file_path" (String) - The file path of the area the checkpoint is in.
+* "can_update" (Bool) - If the checkpoint can update.
+### current_level_name (String)
+The name of the current level.
+### current_area_name (String)
+The current name of the area that appears at the bottom of the HUD.
+### current_area_file_path (String)
+The current area's file path.
+### player_currently_dead (Bool)
+This is true when the player is dead.
+### player_previously_dead (Bool)
+???
 # GameState
 ## Variables
 ### finish_touched (Bool)
