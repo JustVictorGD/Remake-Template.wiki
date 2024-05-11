@@ -68,6 +68,36 @@ Amount of milliseconds that have passed.
 The time shown on the timer on the bottom right.
 ### millisecond_string (String)
 The string separate from time_string that specifically shows the milliseconds.
+### letters (Array)
+The array containing every letter in the alphabet. Used for decimal to letter conversions and vise versa.
+## Functions
+### player_respawn()
+Respawns the player. Usually after they die.
+### update_checkpoint()
+Sets the current checkpoint's can_update variable to true.
+### coin_collected(coin_id)
+Handles collecting the coin by setting the coins save status to collected and incrementing the money by 1.
+* coin_id (Int) - ID of the coin collected.
+### key_collected(true_id)
+Sets the save status of the key collected to collected.
+* true_id (Int) - The automatically assigned internal ID of the key. Not to be confused with the manually assigned key_id.
+### checkpoint_touched()
+Saves all collected collectables.
+### decimal_to_letter(decimal)
+Converts a number into a letter from the letters array.
+* decimal (Int) - The number to convert to a letter.
+### travel_areas(direction)
+Changes the area in a specific direction.
+* direction (Vector2i) - The direction to change the area. I am NOT explaining how it works beyond this. You should know how a Vector works.
+### create_level_dictionaries() [*]
+TO BE DOCUMENTED
+### create_area_dictionaries() [*]
+TO BE DOCUMENTED
+### create_save_arrays(level, area) [*]
+TO BE DOCUMENTED
+### check_normal_doors(key_id)
+Checks all normal doors for a door matching the id of the given key_id.
+* key_id (Int) - Key ID to check for.
 # GameState
 ## Variables
 ### finish_touched (Bool)
