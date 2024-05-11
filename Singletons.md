@@ -26,6 +26,16 @@ The current area's file path.
 This is true when the player is dead.
 ### player_previously_dead (Bool)
 ???
+### money (Dictionary)
+The amount of money collected and the max amount of money in the level.
+* "amount" (Int) - The current amount of money collected.
+* "requirement" (Int) - The total amount of money in the level.
+* "satisfied" (Bool) - Whether or not all the coins in the level have been collected.
+### object_id_generation (Dictionary)
+Used to automatically assign IDs to certain objects.
+* "coin" (Int) - Current coin ID.
+* "key" (Int) - Current key ID.
+* "checkpoint" (Int) - Current checkpoint ID.
 # GameState
 ## Variables
 ### finish_touched (Bool)
