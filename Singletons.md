@@ -36,6 +36,14 @@ Used to automatically assign IDs to certain objects.
 * "coin" (Int) - Current coin ID.
 * "key" (Int) - Current key ID.
 * "checkpoint" (Int) - Current checkpoint ID.
+### cutscene_info (Dictionary)
+TO BE DOCUMENTED
+* "key_collected" (Int) - The key ID collected.
+* "money_reached" (Int) - The amount of money collected.
+### save_data (Dictionary)
+This will contain the game's save data.
+### coordinates_data (Dictionary)
+TO BE DOCUMENTED
 # GameState
 ## Variables
 ### finish_touched (Bool)
